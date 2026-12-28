@@ -223,7 +223,7 @@ VerifHub AI is included in **Traffic** (−5%) and **All In One** (−10%). [Pac
 | Bundle | Discount | Included |
 |---|---|---|
 | **Traffic** | −5% | VerifHub AI |
-| **All In One** | −10% | MyMask AI, ZOI Talks, Replika, Skriper, Vadira, IMPERATORI, RiderSwap, VerifHub AI |
+| **All In One** | −10% | MyMask AI, ZOI Talks, Replika, [Pozza.ai](https://github.com/deepdrogo#pozza), Skriper, Vadira, Masting, VerifHub AI, RiderSwap, HyperBlast AI |
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
@@ -269,7 +269,7 @@ See VerifHub AI in action before you pay — our agent gets in touch and walks y
   <a href="https://t.me/drogoz"><img src="assets/badges/drogoz.svg" alt="Telegram"/></a>
   <a href="mailto:hello@drogoz.network"><img src="assets/badges/hello-drogoz-network.svg" alt="Email"/></a>
   <br/><br/>
-  <sub><b>More from the network:</b> <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/safedesk-business">SafeDesk</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/imperatori">IMPERATORI</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/drogopay-com">DrogoPay</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a></sub>
+  <sub><b>More from the network:</b> <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/safedesk-business">SafeDesk</a> · <a href="https://github.com/deepdrogo#pozza">Pozza.ai</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/imperatori">IMPERATORI</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/drogopay-com">DrogoPay</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a></sub>
   <br/><br/>
   <sub>© 2026 Drogoz Network. All rights reserved. Provided strictly for lawful use — see the <a href="https://drogoz.network/legal/">Legal Center</a>. Each user is solely responsible for how they use the software.</sub>
 </div>
