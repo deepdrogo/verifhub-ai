@@ -218,12 +218,12 @@ flowchart LR
 
 <sub>Per-record prices as published on <a href="https://verifhub.ai/#pricing">verifhub.ai</a> (September 2026) — the balance page inside the product always shows the current rate. Create an account in under a minute: no card, no sales call — top up when you are ready to run your first batch.</sub>
 
-VerifHub AI is part of the **Traffic** bundle (−5%) — *Everything for traffic ops* — and of **All In One** (−10%) — *Every product, best price*. Take several products together and save more: [Packages & bundles](https://drogoz.network/#packages) · [Pricing & calculator](https://drogoz.network/pricing/).
+VerifHub AI is included in **Traffic** (−5%) and **All In One** (−10%). [Packages & bundles](https://drogoz.network/#packages) · [Pricing & calculator](https://drogoz.network/pricing/).
 
 | Bundle | Discount | Included |
 |---|---|---|
-| **Traffic** | −5% | Lidaro AI, VerifHub AI |
-| **All In One** | −10% | MyMask AI, Replika, Lidaro AI, IMPERATORI, ZOI Talks, RiderSwap, VerifHub AI, Vadira, Skriper |
+| **Traffic** | −5% | VerifHub AI |
+| **All In One** | −10% | MyMask AI, Replika, IMPERATORI, ZOI Talks, RiderSwap, VerifHub AI, Vadira, Skriper |
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
@@ -269,7 +269,7 @@ See VerifHub AI in action before you pay — our agent gets in touch and walks y
   <a href="https://t.me/drogoz"><img src="assets/badges/drogoz.svg" alt="Telegram"/></a>
   <a href="mailto:hello@drogoz.network"><img src="assets/badges/hello-drogoz-network.svg" alt="Email"/></a>
   <br/><br/>
-  <sub><b>More from the network:</b> <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Lidaro AI</a> · <a href="https://github.com/deepdrogo/imperatori">IMPERATORI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/drogopay-com">DrogoPay</a> · <a href="https://github.com/deepdrogo/mytasker">MyTasker</a> · <a href="https://github.com/deepdrogo/mamont-tech">Mamont</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a></sub>
+  <sub><b>More from the network:</b> <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/imperatori">IMPERATORI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/drogopay-com">DrogoPay</a> · <a href="https://github.com/deepdrogo/drogscan">DrogScan</a></sub>
   <br/><br/>
   <sub>© 2026 Drogoz Network. All rights reserved. Provided strictly for lawful use — see the <a href="https://drogoz.network/legal/">Legal Center</a>. Each user is solely responsible for how they use the software.</sub>
 </div>
